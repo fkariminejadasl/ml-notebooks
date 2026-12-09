@@ -106,14 +106,22 @@ These directories are accessible system-wide, so all users on the system can use
 
 #### File Transfer
 
-| Command                                     | Description                                                                 |
-|---------------------------------------------|-----------------------------------------------------------------------------|
-| `scp [source] [user@host:destination]`      | Securely copy files between hosts over a network.                           |
-| `rsync [source] [user@host:destination]`    | Synchronize files and directories between two locations efficiently.        |
-| `mount [device] [mount_point]`              | Mount a device to the filesystem.                                           |
-| `umount [device]`                           | Unmount a device from the filesystem.                                       |
-| `sshfs user@remote:/remote/path /local/mountpoint`| Mount remote files and open them in your file browser as if they were local.|
-| `fusermount -uz /path/to/mountpoint` <br> or `umount -l /path/to/mountpoint` | Unmount remote files, which was mounted by sshfs. | 
+| Command | Description |
+|---------|-------------|
+| `scp [source] [user@host:destination]` | Securely copy files between hosts over a network. |
+| `rsync [source] [user@host:destination]` | Synchronize files and directories between two locations efficiently. |
+| `mount [device] [mount_point]` | Mount a device to the filesystem. |
+| `umount [device]` | Unmount a device from the filesystem. |
+| `sshfs user@remote:/remote/path /local/mountpoint` | Mount remote files and access them as if they were local. |
+| `fusermount -uz /path/to/mountpoint` <br> or `umount -l /path/to/mountpoint` | Unmount a remote filesystem mounted using SSHFS or rclone on Linux. |
+| `rclone config` | Configure connections to remote storage services such as Google Drive, OneDrive, Dropbox, S3, or SFTP. |
+| `rclone listremotes` | List all configured remote storage connections. |
+| `rclone ls remote:/path` | List files and their sizes in remote storage. |
+| `rclone copy [source] [destination]` | Copy files between local and remote storage without deleting extra destination files. |
+| `rclone sync [source] [destination]` | Synchronize the destination with the source, deleting extra destination files if necessary. |
+| `rclone move [source] [destination]` | Move files between local and remote storage. |
+| `rclone mount remote:/path /local/mountpoint --vfs-cache-mode writes` | Mount remote storage as a local filesystem with write caching enabled. |
+| `rclone check [source] [destination]` | Verify that files at the source and destination match. | 
 
 * `fusermount -z` or `umount -l` is for lazy unmounting. This allows you to move on without waiting for the system to resolve the issue.
 
