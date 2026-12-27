@@ -577,6 +577,7 @@ Here is a list of free GPUs:
 - [VULTR](https://www.vultr.com/pricing/)
 - [Novita](https://novita.ai/gpu-instance/pricing)
 - [lightning.ai](https://lightning.ai/pricing)
+- [Apidly Cloud](https://apidly.com/pricing)
 - [Hyperbolic.xyz](https://hyperbolic.xyz/)
 - [Latitude AI](https://www.latitude.sh/accelerate)
 - [Paperspace](https://www.paperspace.com/pricing)
